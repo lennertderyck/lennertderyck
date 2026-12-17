@@ -11,7 +11,7 @@ I have a background in graphic design, but graduated as a full-stack JavaScript 
 
 ---
 
-<img style="float: right;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lennertderyck&layout=compact">
+<img style="float: right;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lennertderyck&layout=compact&theme=dark">
 
 <!--
 **lennertderyck/lennertderyck** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
